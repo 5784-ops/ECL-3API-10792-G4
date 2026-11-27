@@ -1,0 +1,27 @@
+# Resultados de compilação
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+TestResults/
+
+# Base de dados SQLite (é gerada com "dotnet ef database update")
+*.db
+*.db-shm
+*.db-wal
+
+# Segredos e configurações locais
+.env
+*.env
+appsettings.*.local.json
+secrets.json
+*.pfx
+*.user
+
+# IDEs e sistema
+.vs/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
